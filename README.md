@@ -72,3 +72,14 @@ Selenite Lite SDR++, Selenite Lite SDR RX, Селенит Лайт SDR++, Сел
 ## License
 
 A license has not yet been selected for this repository.
+
+## ❤️ Support the project / Поддержать проект
+
+If you find this project useful, you can make a voluntary donation to support its continued development, improvements and bug fixes.
+
+Если этот проект оказался вам полезен, вы можете добровольно поддержать его дальнейшее развитие, улучшения и исправление ошибок.
+
+[![ЮMoney — российские карты / Russian cards](https://img.shields.io/badge/YooMoney-Russian%20cards-8B3FFD?style=for-the-badge)](https://yoomoney.ru/to/4100119714673182)
+[![Boosty — зарубежные карты / International cards](https://img.shields.io/badge/Boosty-International%20cards-F15F2C?style=for-the-badge)](https://boosty.to/k_a_tz/donate)
+
+Thank you for your support! / Спасибо за поддержку!
